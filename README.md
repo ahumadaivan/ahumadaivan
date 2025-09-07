@@ -1,5 +1,12 @@
-## Hi there 👋
+## Buenas! 👋
 
+### Sobre mí
+
+Mi nombre es Iván Adolfo Ahumada, soy estudiante de Ingeniería Informática y Psicología la Universidad Nacional de Mar del Plata y trabajo como ayudante estudiante en la facultad de ingeniería.
+
+### Intereses como desarrollador
+
+He llevado a cabo varios proyectos de desarrollo de software por cuenta propio y durante casi un año trabajando como desarrollador web. Además de desarrollo web, tambien he realizado desarrollo de videojuegos con godot habiendo participado en gamejams, y he incursionado en el mundo de la ciberseguridad a través de HackTheBox y con cursos de Cisco. Mis objetivos con la web3 son actualizarme en una tecnología moderna que se encuentra en constante crecimiento, lograr complementar mis conocimientos previos al curso con los nuevos adquiridos sobre blockchain ETH y poder llevar a cabo nuevos proyectos que de otra forma no serían posibles.
 <!--
 **ahumadaivan/ahumadaivan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
